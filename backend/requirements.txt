@@ -35,7 +35,7 @@ pydantic-core==2.41.4
 pydantic-settings==2.11.0
 pygments==2.19.2
 python-dotenv==1.2.1
-python-multipart==0.0.20
+python-multipart==0.0.22
 pyyaml==6.0.3
 referencing==0.37.0
 requests==2.32.5
